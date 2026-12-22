@@ -1,14 +1,12 @@
-<div align="center">
-  <img src="banner.svg" alt="Luma Vía" width="880">
-  <p><sub><a href="../README.md">🇺🇸 English</a> · <strong>🇪🇸 Español</strong></sub></p>
-  <p>
-    <a href="https://github.com/Santiagoc57/LumaVia/actions"><img src="https://github.com/Santiagoc57/LumaVia/actions/workflows/build.yml/badge.svg" alt="Compilación"></a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="Android 8.0+">
-    <img src="https://img.shields.io/badge/datos-abiertos%20e%20incluidos-16a34a" alt="Datos abiertos">
-    <a href="../LICENSE"><img src="https://img.shields.io/badge/licencia-MIT-green" alt="MIT"></a>
-  </p>
-  <p><strong>Un copiloto para manejar en Android: tu velocidad flotando sobre Maps, un aviso hablado antes de cada fotomulta que tienes adelante y el registro de cada viaje. Sin cuentas ni anuncios.</strong></p>
-</div>
+# Luma Vía
+
+Consulta la velocidad del trayecto y escucha avisos locales.
+
+**[Cómo empezar](#compilar)** · [English](../README.md) · [Contacto](https://github.com/Santiagoc57/LumaVia/issues/new?title=Contacto%20%7C%20Luma%20V%C3%ADa) · [![CI](https://github.com/Santiagoc57/LumaVia/actions/workflows/build.yml/badge.svg)](https://github.com/Santiagoc57/LumaVia/actions/workflows/build.yml)
+
+**Primera prueba.** Con el vehículo estacionado, configura el GPS y revisa la velocidad en pantalla. La cobertura depende de los datos de Medellín y el Valle de Aburrá. Respeta siempre la señalización.
+
+<img src="assets/social-preview.png" width="480" alt="Luma Vía · Android · Medellín">
 
 Las apps de navegación avisan de algunas cámaras, a veces. **Luma Vía** (paquete `com.lumacontrol.via`) arranca sola
 cuando manejas, mira solo las cámaras **delante de ti y en tu sentido**, y te dice dónde está cada una y su límite a
@@ -92,3 +90,11 @@ app/src/main/assets/         cams.kml, ansv.tsv, limits.txt
 ```
 
 Licencia del código: [MIT](../LICENSE).
+
+## Contacto y colaboración
+
+¿Te interesa Luma Vía o quieres colaborar? [No dudes en contactarme por GitHub](https://github.com/Santiagoc57/LumaVia/issues/new?title=Contacto%20%7C%20Luma%20V%C3%ADa).
+
+[Reporta un error](https://github.com/Santiagoc57/LumaVia/issues/new?template=bug.md) o [propón una mejora](https://github.com/Santiagoc57/LumaVia/issues/new?template=feature.md). Para empezar, prueba la guía y envía una corrección con el paso que te generó dudas.
+
+Los reportes son públicos. Omite datos personales y credenciales. Si te resultó útil, puedes dejar una estrella o [ver mis otros proyectos](https://github.com/Santiagoc57?tab=repositories).

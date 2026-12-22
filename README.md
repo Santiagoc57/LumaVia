@@ -1,15 +1,12 @@
-<div align="center">
-  <img src="docs/banner.svg" alt="Luma Vía" width="880">
-  <p><sub><strong>🇺🇸 English</strong> · <a href="docs/README.es.md">🇪🇸 Español</a></sub></p>
-  <p>
-    <a href="https://github.com/Santiagoc57/LumaVia/actions"><img src="https://github.com/Santiagoc57/LumaVia/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-    <img src="https://img.shields.io/badge/Android-8.0%2B-3ddc84?logo=android&logoColor=white" alt="Android 8.0+">
-    <img src="https://img.shields.io/badge/Java-plain-f89820?logo=openjdk&logoColor=white" alt="Java">
-    <img src="https://img.shields.io/badge/data-open%20%26%20bundled-16a34a" alt="Open data">
-    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT"></a>
-  </p>
-  <p><strong>A driving co-pilot for Android: your speed floating over Maps, a spoken warning before every photo-radar camera ahead of you, and a log of every trip. No accounts, no ads.</strong></p>
-</div>
+# Luma Vía
+
+See trip speed and hear local road alerts.
+
+**[Get started](#build)** · [Español](docs/README.es.md) · [Contact](https://github.com/Santiagoc57/LumaVia/issues/new?title=Contact%20%7C%20Luma%20V%C3%ADa) · [![CI](https://github.com/Santiagoc57/LumaVia/actions/workflows/build.yml/badge.svg)](https://github.com/Santiagoc57/LumaVia/actions/workflows/build.yml)
+
+**Try it.** While parked, set up GPS and check the speed overlay. Coverage depends on local data for Medellín and the Aburrá Valley. Always follow posted signs.
+
+<img src="docs/assets/social-preview.png" width="480" alt="Luma Vía · Android · Medellín">
 
 Navigation apps warn about some cameras, sometimes. **Luma Vía** (package `com.lumacontrol.via`) starts on its own when
 you drive, looks only at the cameras **ahead of you and in your direction**, and tells you where each one is and its
@@ -92,3 +89,11 @@ app/src/main/assets/         cams.kml, ansv.tsv, limits.txt
 ```
 
 Code license: [MIT](LICENSE).
+
+## Contact and contributions
+
+Interested in Luma Vía or a collaboration? [Feel free to contact me on GitHub](https://github.com/Santiagoc57/LumaVia/issues/new?title=Contact%20%7C%20Luma%20V%C3%ADa).
+
+[Report a bug](https://github.com/Santiagoc57/LumaVia/issues/new?template=bug.md) or [suggest a feature](https://github.com/Santiagoc57/LumaVia/issues/new?template=feature.md). For a first contribution, try the setup guide and send a correction for any step that was unclear.
+
+Issues are public. Leave out personal data and credentials. If this helped, consider a star or [explore my other projects](https://github.com/Santiagoc57?tab=repositories).
