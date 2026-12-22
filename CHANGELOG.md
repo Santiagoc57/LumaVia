@@ -1,5 +1,8 @@
 # Cambios
 
+## 1.3 · 2026-12-22
+- Aviso cuando hay versión nueva: una vez al día mira las publicaciones de LumaBright en GitHub, sin mandar datos. También en Ayuda › Buscar versión nueva.
+
 ## 1.2.1 · 2026-12-21
 - Abre mucho más rápido: muestra las 20 cámaras más cercanas y las demás en su propia lista, con buscador.
 
