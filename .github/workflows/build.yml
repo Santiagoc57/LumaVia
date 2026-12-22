@@ -26,6 +26,10 @@ jobs:
           else
             echo "Sin secreto: se firma con la clave de depuración."
           fi
+      - name: Pruebas
+        run: gradle :app:testDebugUnitTest
+        env:
+          LUMA_KEYSTORE_PASSWORD: ${{ secrets.LUMA_KEYSTORE_PASSWORD }}
       - run: gradle :app:assembleDebug
         env:
           LUMA_KEYSTORE_PASSWORD: ${{ secrets.LUMA_KEYSTORE_PASSWORD }}

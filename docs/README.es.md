@@ -9,8 +9,8 @@ Consulta la velocidad del trayecto y escucha avisos locales.
 <img src="assets/social-preview.png" width="480" alt="Luma Vía · Android · Medellín">
 
 Las apps de navegación avisan de algunas cámaras, a veces. **Luma Vía** (paquete `com.lumacontrol.via`) arranca sola
-cuando manejas, mira solo las cámaras **delante de ti y en tu sentido**, y te dice dónde está cada una y su límite a
-~1 km y otra vez a 300 m, bajando Google Maps un momento para que la oigas.
+cuando manejas, mira solo las cámaras **delante de ti y en tu sentido**, y te dice dónde está cada una y su límite
+300 m antes en ciudad o 2 km antes en carretera, bajando Google Maps un momento para que la oigas.
 
 > [!NOTE]
 > Los datos de cámaras incluidos cubren Medellín y el Valle de Aburrá. También es parte del
@@ -20,14 +20,15 @@ cuando manejas, mira solo las cámaras **delante de ti y en tu sentido**, y te d
 
 | Función | Descripción |
 | --- | --- |
-| **Arranca sola** | Cuando se conecta el Bluetooth del carro, cuando Android detecta que vas en un vehículo o cuando Maps, Zaxor o Waze empiezan a navegar; se detiene al bajarte o al acabar la ruta. |
+| **Arranca sola** | Cuando se conecta el Bluetooth del carro, cuando Android detecta que vas en un vehículo o cuando Maps, Zaxor o Waze empiezan a navegar; se detiene al bajarte, al acabar la ruta o tras 15 minutos sin moverte. |
 | **Burbuja de velocidad** | Una burbuja que se arrastra sobre el mapa: tu velocidad en el círculo y el límite de la cámara en una señal roja. Recuerda su posición. |
-| **Avisos hablados** | A ~1 km y ~300 m, con un sonido corto opcional y voz calmada o más rápida; también avisa si vas por encima del límite cerca de una cámara. |
+| **Avisos hablados** | A 300 m en ciudad; en carretera a 2 km y otra vez a 500 m. Tú eliges las distancias. Con un sonido corto opcional y voz calmada o más rápida; también avisa si vas por encima del límite cerca de una cámara. |
 | **Solo lo que viene** | Ignora las cámaras que quedaron atrás o que miran el otro sentido. Normaliza calles («Cl. 10» = «Calle 10»). |
 | **Imagen del punto** | La notificación muestra la foto de la cámara o un mapa pequeño de OpenStreetMap con la flecha del sentido. |
 | **Tus cámaras** | Agrega una cámara mientras manejas; las inactivas se pueden incluir o no. |
 | **Registro de viajes** | Los últimos 120 viajes y un resumen semanal: km, velocidad media, cámaras y excesos, más un resumen hablado al llegar. |
 | **Widget y botón** | Velocidad, próxima cámara y distancia mientras manejas, botón para empezar si no; botón en Ajustes rápidos. |
+| **Bienvenida y ayuda** | Un recorrido animado la primera vez, cómo se usa, qué pasa con tus datos, pasarle la app a alguien y un botón para borrar todo. |
 
 ## Cómo funciona
 
@@ -39,7 +40,7 @@ flowchart LR
   tile["Botón / widget"] --> start
   start["DriveService<br/>GPS"] --> ahead["Cámaras adelante<br/>y en tu sentido"]
   cams[("cams.kml (SIMM) + ansv.tsv<br/>+ tus cámaras<br/>actualizado cada semana")] --> ahead
-  ahead --> voice["Voz a 1 km y 300 m<br/>baja Maps"]
+  ahead --> voice["Voz: 300 m en ciudad, 2 km en carretera<br/>baja Maps"]
   ahead --> bubble["Burbuja de velocidad<br/>sobre el mapa"]
   start --> trips[("Viajes<br/>últimos 120 + resumen semanal")]
 ```
@@ -62,6 +63,7 @@ Necesitas JDK 21, el SDK de Android 34 y Gradle 8.7.
 ```bash
 git clone https://github.com/Santiagoc57/LumaVia.git
 cd LumaVia
+gradle :app:testDebugUnitTest   # cuándo una cámara queda adelante
 gradle :app:assembleDebug
 ```
 
@@ -86,6 +88,7 @@ app/src/main/java/com/lumacontrol/via/
   Bubble, ViaWidget, DriveTile   burbuja, widget y botón
   CarReceiver, MotionReceiver, NavListener   arranque y parada automáticos
   Trips, MapShot             registro de viajes e imagen de cada punto
+  WelcomeActivity, HelpActivity   bienvenida, ayuda y compartir
 app/src/main/assets/         cams.kml, ansv.tsv, limits.txt
 ```
 

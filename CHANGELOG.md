@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.2 · 2026-12-21
+- Bienvenida animada la primera vez, pantalla de Ayuda con privacidad e invitar a alguien, y «Borrar todo».
+- Avisos a 300 m en ciudad y a 2 km (y otra vez a 500 m) en carretera; se pueden cambiar.
+- Ya no arranca con un «vas en carro» viejo y se apaga sola tras 15 minutos quieta.
+- Ubicación más estable y pruebas automáticas de qué cámara queda adelante.
+
 ## 2026-12-17
 - Primer repositorio propio, separado del monorepo [LumaBright](https://github.com/Santiagoc57/LumaBright).
 - README en inglés con versión en español.
