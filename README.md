@@ -25,7 +25,7 @@ limit 300 m before in the city, or 2 km before on the open road, lowering Google
 | **Spoken warnings** | 300 m before in the city; 2 km and again 500 m before on the open road. You choose the distances. With an optional short chime and a calm or faster voice; it also warns if you are over the limit near a camera. |
 | **Only what's ahead** | Cameras behind you or watching the other direction are ignored. Street names are normalized ("Cl. 10" = "Calle 10"). |
 | **Picture of the spot** | The notification shows the city's photo of the camera or a small OpenStreetMap map with its direction arrow. |
-| **Your own cameras** | Add a camera while driving; inactive cameras can be included or not. |
+| **Your own cameras** | Add a camera while driving; inactive cameras can be included or not. The nearest 20 are on the main screen; the full list has a search box. |
 | **Trip log** | The last 120 trips and a weekly summary: km, average speed, cameras passed and times over the limit, plus a spoken summary when you arrive. |
 | **Widget and tile** | Speed, next camera and its distance while driving, a start button otherwise; a Quick Settings tile. |
 | **Welcome and help** | An animated first-run tour, how to use the app, what happens to your data, a way to share the app, and a button to erase everything. |

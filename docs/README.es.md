@@ -25,7 +25,7 @@ cuando manejas, mira solo las cámaras **delante de ti y en tu sentido**, y te d
 | **Avisos hablados** | A 300 m en ciudad; en carretera a 2 km y otra vez a 500 m. Tú eliges las distancias. Con un sonido corto opcional y voz calmada o más rápida; también avisa si vas por encima del límite cerca de una cámara. |
 | **Solo lo que viene** | Ignora las cámaras que quedaron atrás o que miran el otro sentido. Normaliza calles («Cl. 10» = «Calle 10»). |
 | **Imagen del punto** | La notificación muestra la foto de la cámara o un mapa pequeño de OpenStreetMap con la flecha del sentido. |
-| **Tus cámaras** | Agrega una cámara mientras manejas; las inactivas se pueden incluir o no. |
+| **Tus cámaras** | Agrega una cámara mientras manejas; las inactivas se pueden incluir o no. Las 20 más cercanas salen en el inicio; la lista completa tiene buscador. |
 | **Registro de viajes** | Los últimos 120 viajes y un resumen semanal: km, velocidad media, cámaras y excesos, más un resumen hablado al llegar. |
 | **Widget y botón** | Velocidad, próxima cámara y distancia mientras manejas, botón para empezar si no; botón en Ajustes rápidos. |
 | **Bienvenida y ayuda** | Un recorrido animado la primera vez, cómo se usa, qué pasa con tus datos, pasarle la app a alguien y un botón para borrar todo. |

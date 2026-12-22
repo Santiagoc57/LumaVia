@@ -1,5 +1,8 @@
 # Cambios
 
+## 1.2.1 · 2026-12-21
+- Abre mucho más rápido: muestra las 20 cámaras más cercanas y las demás en su propia lista, con buscador.
+
 ## 1.2 · 2026-12-21
 - Bienvenida animada la primera vez, pantalla de Ayuda con privacidad e invitar a alguien, y «Borrar todo».
 - Avisos a 300 m en ciudad y a 2 km (y otra vez a 500 m) en carretera; se pueden cambiar.
