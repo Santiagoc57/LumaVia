@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.4 · 2026-12-22
+- Copia de seguridad en un archivo: viajes, cámaras agregadas, quitadas o silenciadas, carro y opciones.
+- Al recuperarla, los viajes se suman a los que ya hay. También desde la bienvenida.
+
 ## 1.3 · 2026-12-22
 - Aviso cuando hay versión nueva: una vez al día mira las publicaciones de LumaBright en GitHub, sin mandar datos. También en Ayuda › Buscar versión nueva.
 
